@@ -6,9 +6,9 @@
     "start": "node app.js"
   },
   "dependencies": {
-    "express": "4.19.2",
+    "express": "^4.22.0",
     "ejs": "*",
-    "passport": "~0.1.17",
+    "passport": "^0.7.0",
     "connect-flash": "~0.1.1",
     "passport-facebook": "~1.0.2",
     "facebook-node-sdk": "~0.2.0"
